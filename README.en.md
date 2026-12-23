@@ -42,6 +42,8 @@ Applications, run `xattr -cr /Applications/AutoClipboard.app` if needed.
 [GitHub `v0.3.90`](https://github.com/Lijinzh/Communist-Manifesto-Releases/releases/tag/v0.3.90) ·
 [Gitee `v0.3.90`](https://gitee.com/shan-yujun/Communist-Manifesto-Releases/releases/tag/v0.3.90)
 
+[Release verification](docs/en/maintainers/releases/v0.3.90.md).
+
 <!-- section:s003 -->
 ## Recommended first step: let Codex configure it
 

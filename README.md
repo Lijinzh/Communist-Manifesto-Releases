@@ -42,6 +42,8 @@ macOS 包为 Apple Silicon arm64 的 ad-hoc 签名预览版，未经 Apple 公�
 [GitHub `v0.3.90`](https://github.com/Lijinzh/Communist-Manifesto-Releases/releases/tag/v0.3.90) ·
 [Gitee `v0.3.90`](https://gitee.com/shan-yujun/Communist-Manifesto-Releases/releases/tag/v0.3.90)
 
+[发布验收](docs/zh-CN/maintainers/releases/v0.3.90.md)。
+
 <!-- section:s003 -->
 ## 首先推荐：让 Codex 一句话完成配置
 
