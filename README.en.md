@@ -27,22 +27,20 @@ GitHub remains the primary release source. If GitHub is slow or unavailable on y
 
 AutoClipboard application and firmware update checks try GitHub first and automatically retry through Gitee when GitHub is unavailable. Downloads from either source are still verified against the declared file size and SHA-256 checksum before installation.
 
-### `v0.3.89` Windows / Linux / macOS release
+### `v0.3.90` Windows / Linux / macOS release
 
-`v0.3.89` provides a Windows x64 EXE, Linux amd64 DEB, Apple Silicon macOS unnotarized preview
-DMG, and AI Coding Handle Skill. All three native packages use main-repository commit
-`f45eb4bec69536c93b9e00d70153ac6e5b44ce35`. The desktop adds a persistent “Allow deep sleep while Agent is active”
-device setting, enabled by default. V3 firmware `0.3.71` gives one notification and a four-second
-large battery animation per docking session; full-charge top-ups do not repeat the notification.
-Agent heartbeats, read-only status polling, and IMU streaming follow inactivity sleep policy.
-D4 remains unmaintained.
+`v0.3.90` restores ZKO account sign-in. AutoClipboard opens the
+[ZKO account center](https://account.zkolab.com/account.html) for browser authorization.
+The Windows x64 EXE, Linux amd64 DEB, Apple Silicon macOS preview DMG, and
+AI Coding Handle Skill use source commit `03fe068c6cb816f10e164f8e5fb33d01f3ff3067`.
+V3 firmware remains at `0.3.71`.
 
-The macOS arm64 package is ad-hoc signed and not Apple-notarized. After installation, run
-`xattr -cr /Applications/AutoClipboard.app`. Developer ID, Gatekeeper, and Intel compatibility
-are not claimed.
+The macOS package is an ad-hoc signed, unnotarized Apple Silicon arm64 preview.
+Verify the SHA-256 in `latest.json` before installation. After copying the app to
+Applications, run `xattr -cr /Applications/AutoClipboard.app` if needed.
 
-Native builds and complete download hash verification passed on both sources. See the
-[`v0.3.89` release verification](docs/en/maintainers/releases/v0.3.89.md).
+[GitHub `v0.3.90`](https://github.com/Lijinzh/Communist-Manifesto-Releases/releases/tag/v0.3.90) ·
+[Gitee `v0.3.90`](https://gitee.com/shan-yujun/Communist-Manifesto-Releases/releases/tag/v0.3.90)
 
 <!-- section:s003 -->
 ## Recommended first step: let Codex configure it

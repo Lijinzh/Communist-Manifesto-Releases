@@ -27,18 +27,20 @@ GitHub 仍然是主要发布源。如果所在网络访问 GitHub 很慢、超�
 
 AutoClipboard 的软件更新与固件更新会先尝试 GitHub；GitHub 不可用时，自动改用 Gitee 重新获取更新。无论文件来自哪个源，安装前都会继续核对文件大小和 SHA-256 校验值，不会因为启用备用源而跳过安全校验。
 
-### `v0.3.89` Windows / Linux / macOS 三平台发布
+### `v0.3.90` Windows / Linux / macOS 三平台发布
 
-`v0.3.89` 提供 Windows x64 EXE、Linux amd64 DEB、macOS Apple Silicon 未公证预览 DMG
-和 AI Coding Handle Skill，三平台均从主仓库提交 `f45eb4bec69536c93b9e00d70153ac6e5b44ce35` 原生构建。
-上位机新增“Agent 工作时允许深度睡眠”设备开关（默认开启，断电保留）。V3 固件
-`0.3.71` 对每次放入底座只提示一次，并显示约 4 秒大电池动画；满电停充和补充电不会反复提示。
-Agent 心跳、只读状态轮询与 IMU 推流遵守静置睡眠策略。D4 已停止维护。
+`v0.3.90` 恢复 AutoClipboard 的 ZKO 账户登录。桌面端会在
+[ZKO 账户中心](https://account.zkolab.com/account.html) 打开浏览器授权。
+新版提供 Windows x64 EXE、Linux amd64 DEB、macOS Apple Silicon 未公证预览 DMG
+和 AI Coding Handle Skill，三端使用同一个源码提交
+`03fe068c6cb816f10e164f8e5fb33d01f3ff3067`。沿用 V3 固件 `0.3.71`。
 
-macOS 包面向 arm64，使用 ad-hoc 签名且未经 Apple 公证；首次安装后执行
-`xattr -cr /Applications/AutoClipboard.app`，不声称通过 Gatekeeper、Developer ID 或 Intel 验收。
+macOS 包为 Apple Silicon arm64 的 ad-hoc 签名预览版，未经 Apple 公证。
+安装前核对 `latest.json` 中的 SHA-256；复制到「应用程序」后按需执行
+`xattr -cr /Applications/AutoClipboard.app`。
 
-三平台构建和双源完整下载校验均已通过，详见 [`v0.3.89` 发布验收](docs/zh-CN/maintainers/releases/v0.3.89.md)。
+[GitHub `v0.3.90`](https://github.com/Lijinzh/Communist-Manifesto-Releases/releases/tag/v0.3.90) ·
+[Gitee `v0.3.90`](https://gitee.com/shan-yujun/Communist-Manifesto-Releases/releases/tag/v0.3.90)
 
 <!-- section:s003 -->
 ## 首先推荐：让 Codex 一句话完成配置
